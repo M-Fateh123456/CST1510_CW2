@@ -51,3 +51,9 @@ name = st.text_input("Search student")
 filtered = df[df["name"].str.contains(name, case=False)]
 
 st.dataframe(filtered)
+
+## Part 5 
+
+st.bar_chart(filtered.groupby("city")["sales"].sum())
+
+

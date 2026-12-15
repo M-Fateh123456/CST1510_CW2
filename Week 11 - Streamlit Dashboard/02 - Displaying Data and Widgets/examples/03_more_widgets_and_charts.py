@@ -42,3 +42,9 @@ else:
     st.bar_chart(filtered.groupby("city")["sales"].sum())
     st.line_chart(filtered.set_index("day")["sales"])
     st.dataframe(filtered, hide_index=True)
+
+
+
+## Waalkthrough 2, part 5
+
+st.bar_chart(filtered.groupby("city")["sales"].sum())

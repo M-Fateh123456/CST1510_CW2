@@ -8,3 +8,10 @@ DATA/app.db
 DATA/users.txt
 .streamlit/secrets.toml
 practice/
+# Keep database and user files private
+**/DATA/app.db
+**/DATA/users.txt
+**/users.txt
+**/*.db-journal
+**/.env
+**/secrets.toml
